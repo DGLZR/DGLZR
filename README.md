@@ -2,14 +2,11 @@
 
 [![Frog Daily Check. Turn screen activity into AI work reports. Visit the project.](assets/frog-desk/daily-check.svg)](https://frog-daliy-check.cn)
 
-<p align="center">
-  <a href="https://frog-daliy-check.cn/#download"><img src="assets/frog-desk/download.svg" width="126" alt="Download Frog Daily Check"></a>
-  <a href="https://frog-daliy-check.cn/versions"><img src="assets/frog-desk/releases.svg" width="126" alt="Read the release notes"></a>
-</p>
-
 ![The frog hops between lily pads as a firefly drifts by.](assets/frog-desk/pond-walk.svg)
 
 <p align="center">
-  <a href="assets/frog-desk/good-frog.svg"><img src="assets/frog-desk/feed-frog.svg" width="144" alt="Feed the frog to see the Good Frog sticker"></a>
-  <a href="assets/frog-desk/pond-note.svg"><img src="assets/frog-desk/open-note.svg" width="144" alt="Open a pond note"></a>
+  <img src="assets/frog-desk/croissant-cat.webp" width="48%" alt="A ginger cat naps like a croissant while steam rises from a cup of tea.">
+  <img src="assets/frog-desk/cloud-mail.webp" width="48%" alt="A little cloud floats by with a heart-sealed letter.">
 </p>
+
+![A bunny astronaut drifts beside a peach-colored planet and a tiny smiling star.](assets/frog-desk/pocket-space.webp)
