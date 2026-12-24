@@ -3,14 +3,7 @@
   <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#FFC46F"/><stop offset=".48" stop-color="#FFAE5E"/><stop offset="1" stop-color="#FF985F"/>
   </linearGradient>
-  <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFBE68" stop-opacity=".95"/><stop offset="1" stop-color="#FFBE68" stop-opacity="0"/></linearGradient>
-  <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF9A5F" stop-opacity="0"/><stop offset="1" stop-color="#FF9A5F" stop-opacity=".95"/></linearGradient>
   <clipPath id="frame"><rect width="1600" height="88" rx="26"/></clipPath>
-  <filter id="grain" x="0" y="0" width="100%" height="100%" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" seed="11" stitchTiles="stitch" result="n"/>
-      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.7 0.2 0.05 0 -0.22" result="a"/>
-      <feComposite in="a" in2="SourceGraphic" operator="in"/>
-    </filter>
   <style>
     .track { animation: ticker 36s linear infinite; transform: translateX(-307.00px); }
     @keyframes ticker { from { transform: translateX(-307.00px); } to { transform: translateX(-2953.97px); } }
