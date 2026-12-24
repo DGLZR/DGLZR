@@ -1,53 +1,40 @@
-<!--
-  绿豆蛙的日梦温室 · DGLZR
-  A hand-built, SVG-illustrated GitHub profile.
-  Palette: pine green / mung-bean lime / warm paper / sunrise amber.
--->
+![你好，我是 DGLZR。一只绿豆蛙坐在电脑前，眨眨眼，冒出一个「呱」字。](assets/frog-desk/hello.svg)
 
-<p align="center">
-  <img src="assets/hero.svg" alt="绿豆蛙的日梦温室 — A green frog that loves to daydream. 一只圆滚滚的绿豆蛙坐在月光下的荷叶上，头顶一株小芽，四周有萤火虫和睡莲。DGLZR · DGUT" width="100%">
-</p>
+我叫 **DGLZR**，在 DGUT 写代码。喜欢把日常里那些「要是有个小工具就好了」的念头做出来。
 
-<p align="center">
-  <img src="assets/ticker.svg" alt="绿豆蛙的日梦温室 · A green frog that loves to daydream · Keep dreaming, keep building · DGLZR / DGUT" width="100%">
-</p>
+## 绿豆蛙日报助手
 
-<p align="center">
-  <img src="assets/about.svg" alt="01 · 关于这只蛙：在代码里认真，在白日梦里尽兴。我是 DGLZR，一只爱做白日梦的绿豆蛙。白天在代码里蹦跶，夜里在星星下做梦。偶尔发呆——那是在给下一个想法充电。档案卡：DGLZR / 绿豆蛙 / DGUT / 爱做白日梦 / 2023—NOW。" width="100%">
-</p>
+一款 Windows 工作记录工具。它按设定间隔截取屏幕，用视觉 AI 识别正在做的事，整理出带有分类、时长和摘要的工作时间线。下班时，可以用这些记录生成日报，也能汇总成周报或月报。
 
-<p align="center">
-  <img src="assets/section-works.svg" alt="02 — 池塘里的作品 / Selected works" width="100%">
-</p>
+**[逛逛项目官网 ↗](https://frog-daliy-check.cn)**　·　[下载 Windows 版](https://frog-daliy-check.cn/#download)　·　[版本更新](https://frog-daliy-check.cn/versions)
 
-<p align="center">
-  <a href="https://github.com/DGLZR/Car-plate-detect">
-    <img src="assets/project-carplate.svg" alt="01 / COMPUTER VISION — Car-plate-detect：一个把速度写进代码里的车牌检测器。Python · Computer Vision。" width="100%">
-  </a>
-</p>
+![功能演示：标有「示意数据」的时间线依次记录写代码、团队沟通和整理文档，并生成工作日报。](assets/frog-desk/daily-check.svg)
 
-<p align="center">
-  <a href="https://github.com/DGLZR/QT-Homework4">
-    <img src="assets/project-qt.svg" alt="02 / QT SYSTEMS — QT-Homework4：多线程多用户聊天室，让每一句话准时抵达。C++ · Qt · TCP · QThread · JSON。" width="100%">
-  </a>
-</p>
+<details>
+<summary>看看能怎么配置</summary>
 
-<p align="center">
-  <a href="https://github.com/DGLZR/PakePlus-v2.1.8">
-    <img src="assets/project-pake.svg" alt="03 / PACKING PLAYGROUND — PakePlus-v2.1.8：把任意网页，装进 5MB 以内的桌面与移动应用。HTML · Lua · Swift。" width="100%">
-  </a>
-</p>
+截图间隔可调，支持云端模型和本地离线模型。工作记录默认保存在本机，登录后也可使用云端同步。[了解官网的隐私说明](https://frog-daliy-check.cn/#privacy)
 
-<p align="center">
-  <img src="assets/pond-index.svg" alt="03 — 池塘生态 / Pond Index：小小的池塘，大大的白日梦。8 个项目仓库，5 种主要语言：C++ 3、HTML 2、Python 1、Lua 1、Swift 1；收获 4 颗星；2023 年加入 GitHub。数据截至 2026.12.24。" width="100%">
-</p>
+</details>
 
-<p align="center">
-  <img src="assets/footer.svg" alt="写在最后：愿每一个白日梦，都慢慢长成现实。May every daydream quietly grow into reality. — DGLZR, your neighbourhood daydreamer. 青蛙在朝阳下的荷叶上，静候每一个好梦发芽。" width="100%">
-</p>
+## 去池塘转一圈
 
-<p align="center">
-  <a href="https://github.com/DGLZR"><img src="assets/btn-github.svg" height="52" alt="GitHub · @DGLZR"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/DGLZR?tab=repositories"><img src="assets/btn-repos.svg" height="52" alt="Explore repositories"></a>
-</p>
+![池塘小动画：绿豆蛙在三片荷叶之间跳来跳去，一只小飞虫从旁边飞过。](assets/frog-desk/pond-walk.svg)
+
+<details>
+<summary>🟢 给蛙投一颗豆子</summary>
+
+**扑通！** 青蛙盯了三秒，把豆子推到自己脚边。
+
+<img src="assets/frog-desk/good-frog.svg" width="155" alt="成就解锁：今日好蛙">
+
+</details>
+
+<details>
+<summary>📝 翻开蛙的下班便签</summary>
+
+> 今天做成了什么？还有什么卡着？明天先做哪一件？
+>
+> 写完这三句，合上电脑，去池塘坐坐。
+
+</details>

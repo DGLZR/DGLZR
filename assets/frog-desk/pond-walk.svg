@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title description">
+<title id="title">下班后的池塘</title>
+<desc id="description">绿豆蛙在三片荷叶之间蹦来蹦去，一只小虫在旁边飞过。</desc>
+<defs>
+  <clipPath id="frame"><rect width="960" height="220" rx="28"/></clipPath>
+
+</defs>
+<style>
+
+.frog-eyes { transform-origin: center; transform-box: fill-box; animation: blink 6s ease-in-out infinite }
+@keyframes blink { 0%, 39%, 45%, 81%, 87%, 100% {transform:scaleY(1)} 42%, 84% {transform:scaleY(.1)} }
+
+.jumper { animation: hop 13s linear infinite }
+.bug { animation: bug 5s ease-in-out infinite }
+.ripple { transform-box: fill-box; transform-origin: center; animation: pulse 13s ease-out infinite }
+.one {animation-delay: -1s}.two {animation-delay: 2.8s}.three {animation-delay: 5.7s}
+@keyframes hop {
+  0%,16%,97%,100% {transform:translate(0,0)}
+  21% {transform:translate(121px,-58px)}
+  27%,39% {transform:translate(255px,8px)}
+  44% {transform:translate(375px,-55px)}
+  50%,65% {transform:translate(498px,-7px)}
+  70% {transform:translate(382px,-54px)}
+  75%,84% {transform:translate(255px,8px)}
+  90% {transform:translate(123px,-57px)}
+}
+@keyframes pulse {0% {opacity:.7;transform:scale(.67)} 16%,100% {opacity:0;transform:scale(1.35)} }
+@keyframes bug { 35% {transform:translate(-32px,-18px) rotate(-25deg)} 70% {transform:translate(43px,-8px) rotate(18deg)} }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<g clip-path="url(#frame)">
+
+<rect width="960" height="220" fill="#DAEAE0"/>
+<path d="M0 44Q114 81 195 48Q315 -9 427 31T668 38T960 22V0H0Z" fill="#EDF2DD"/>
+<path d="M0 164Q88 162 117 189T226 220H0ZM960 163Q893 164 854 191T733 220H960Z" fill="#C4D6A5"/>
+<path d="M0 197Q86 175 154 220M960 185Q878 190 825 220" fill="none" stroke="#9FB580" stroke-width="2"/>
+<g stroke="#456751" fill="none" stroke-width="3" stroke-linecap="round">
+  <path d="M39 209Q46 178 31 150M48 210Q58 187 75 181M83 209Q84 186 77 168M886 209Q879 179 898 153M910 209Q920 192 937 186M905 207Q901 192 885 182"/>
+  <path d="M30 150L24 130M78 165L76 147M899 151L907 130" stroke="#817452" stroke-width="6"/>
+</g>
+<g stroke="#A1BFAC" fill="none" stroke-width="2" stroke-linecap="round">
+  <path d="M88 112H130M309 123H354M516 72H570M783 86H835M302 187H349M561 190H611M793 136H845M129 177H161"/>
+</g>
+<g transform="translate(206 149)">
+  <ellipse cy="10" rx="73" ry="26" fill="#81ABA0" opacity=".36"/>
+  <path d="M0 0L55 -17A66 24 0 1 0 64 -7Z" fill="#97C672" stroke="#365C4C" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M0 0L-43 -14M0 0L-42 13M0 0L23 17" fill="none" stroke="#527547" opacity=".64" stroke-width="1.5" stroke-linecap="round"/>
+</g><g transform="translate(461 157)">
+  <ellipse cy="10" rx="73" ry="26" fill="#81ABA0" opacity=".36"/>
+  <path d="M0 0L55 -17A66 24 0 1 0 64 -7Z" fill="#ABC974" stroke="#365C4C" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M0 0L-43 -14M0 0L-42 13M0 0L23 17" fill="none" stroke="#527547" opacity=".64" stroke-width="1.5" stroke-linecap="round"/>
+</g><g transform="translate(704 142)">
+  <ellipse cy="10" rx="73" ry="26" fill="#81ABA0" opacity=".36"/>
+  <path d="M0 0L55 -17A66 24 0 1 0 64 -7Z" fill="#B0CF78" stroke="#365C4C" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M0 0L-43 -14M0 0L-42 13M0 0L23 17" fill="none" stroke="#527547" opacity=".64" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<ellipse class="ripple one" cx="206" cy="151" rx="85" ry="30" fill="none" stroke="#779E8C" stroke-width="2" opacity="0"/>
+<ellipse class="ripple two" cx="461" cy="159" rx="85" ry="30" fill="none" stroke="#779E8C" stroke-width="2" opacity="0"/>
+<ellipse class="ripple three" cx="704" cy="144" rx="85" ry="30" fill="none" stroke="#779E8C" stroke-width="2" opacity="0"/>
+<g transform="translate(206 148)"><g class="jumper"><g transform="scale(.53)"><g stroke="#25352A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-54 -33Q-85 -24 -83 -9Q-62 -3 -43 -18M55 -33Q87 -22 83 -8Q62 -2 43 -18" fill="#8BC86D"/>
+  <path d="M-76 -48Q-82 -77 -56 -98Q-61 -122 -42 -130Q-21 -136 -12 -113Q5 -117 18 -113Q28 -139 49 -131Q68 -123 62 -100Q82 -82 79 -49Q79 -14 40 -9H-34Q-72 -11 -76 -48Z" fill="#B2DF79"/>
+  <path d="M-69 -55Q-54 -64 -34 -53Q-13 -43 11 -45Q41 -47 68 -60Q70 -15 35 -14H-35Q-63 -19 -69 -55Z" fill="#CEEE99" stroke="none"/>
+  <g class="frog-eyes">
+    <ellipse cx="-36" cy="-110" rx="14" ry="15" fill="#FFFDF8" stroke-width="3.6"/>
+    <ellipse cx="43" cy="-111" rx="14" ry="15" fill="#FFFDF8" stroke-width="3.6"/>
+    <circle cx="-30" cy="-110" r="6.3" fill="#25352A" stroke="none"/>
+    <circle cx="48" cy="-111" r="6.3" fill="#25352A" stroke="none"/>
+  </g>
+  <path d="M-6 -77Q9 -73 29 -77" fill="none"/>
+  <ellipse cx="-41" cy="-74" rx="12" ry="6" fill="#F1A899" stroke="none"/>
+  <ellipse cx="51" cy="-74" rx="10" ry="6" fill="#F1A899" stroke="none"/>
+  <path d="M-35 -21Q-29 -35 -14 -32M31 -21Q37 -35 52 -32" fill="none"/>
+</g></g></g></g>
+<g transform="translate(789 73)"><g class="bug">
+  <ellipse cx="-8" cy="-4" rx="8" ry="4" fill="#FDF9E9" transform="rotate(23 -8 -4)"/>
+  <ellipse cx="8" cy="-4" rx="8" ry="4" fill="#FDF9E9" transform="rotate(-23 8 -4)"/>
+  <circle r="5.5" fill="#FFC96E" stroke="#846434" stroke-width="2"/>
+</g></g>
+<g><path d="M 122 56 Q 124.6 63.4 132 66 Q 124.6 68.6 122 76 Q 119.4 68.6 112 66 Q 119.4 63.4 122 56 Z" fill="#FDF8DC" opacity="1" /><path d="M 327 62 Q 328.82 67.18 334 69 Q 328.82 70.82 327 76 Q 325.18 70.82 320 69 Q 325.18 67.18 327 62 Z" fill="#FFF9E4" opacity="1" /><path d="M 643 65 Q 645.86 73.14 654 76 Q 645.86 78.86 643 87 Q 640.14 78.86 632 76 Q 640.14 73.14 643 65 Z" fill="#FFF9E4" opacity="1" /><path d="M 851 101 Q 852.82 106.18 858 108 Q 852.82 109.82 851 115 Q 849.18 109.82 844 108 Q 849.18 106.18 851 101 Z" fill="#F1A878" opacity="1" /></g>
+<rect x="1" y="1" width="958" height="218" rx="27" fill="none" stroke="#C2D7C7" stroke-width="2"/>
+
+</g>
+</svg>
