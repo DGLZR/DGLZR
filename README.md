@@ -9,12 +9,7 @@
 
 ![The frog hops between lily pads as a firefly drifts by.](assets/frog-desk/pond-walk.svg)
 
-<details>
-  <summary><img src="assets/frog-desk/feed-frog.svg" width="190" align="middle" alt="Feed the frog"></summary>
-  <img src="assets/frog-desk/good-frog.svg" width="176" alt="Achievement unlocked: Good Frog">
-</details>
-
-<details>
-  <summary><img src="assets/frog-desk/open-note.svg" width="190" align="middle" alt="Open a pond note"></summary>
-  <img src="assets/frog-desk/pond-note.svg" width="340" alt="What got done? What got stuck? What comes first tomorrow?">
-</details>
+<p align="center">
+  <a href="assets/frog-desk/good-frog.svg"><img src="assets/frog-desk/feed-frog.svg" width="144" alt="Feed the frog to see the Good Frog sticker"></a>
+  <a href="assets/frog-desk/pond-note.svg"><img src="assets/frog-desk/open-note.svg" width="144" alt="Open a pond note"></a>
+</p>
