@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DGLZR"><img src="assets/btn-github.svg" height="54" alt="GitHub · @DGLZR"></a>
+  <a href="https://github.com/DGLZR"><img src="assets/btn-github.svg" height="52" alt="GitHub · @DGLZR"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/DGLZR?tab=repositories"><img src="assets/btn-repos.svg" height="54" alt="Explore repositories"></a>
+  <a href="https://github.com/DGLZR?tab=repositories"><img src="assets/btn-repos.svg" height="52" alt="Explore repositories"></a>
 </p>
