@@ -6,7 +6,7 @@
 
 一款 Windows 工作记录工具。它按设定间隔截取屏幕，用视觉 AI 识别正在做的事，整理出带有分类、时长和摘要的工作时间线。下班时，可以用这些记录生成日报，也能汇总成周报或月报。
 
-**[逛逛项目官网 ↗](https://frog-daliy-check.cn)**　·　[下载 Windows 版](https://frog-daliy-check.cn/#download)　·　[版本更新](https://frog-daliy-check.cn/versions)
+**[项目官网 ↗](https://frog-daliy-check.cn)**　·　[下载](https://frog-daliy-check.cn/#download)　·　[更新日志](https://frog-daliy-check.cn/versions)
 
 ![功能演示：标有「示意数据」的时间线依次记录写代码、团队沟通和整理文档，并生成工作日报。](assets/frog-desk/daily-check.svg)
 
